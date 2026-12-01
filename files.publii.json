@@ -97,12 +97,12 @@
     {
         "path": "/authors/jorge-s-joyner/index.html",
         "type": "file",
-        "md5": "751c4f76c72bd5afc9c43f89ce0debf8"
+        "md5": "9a989809ef6077615d05049726354458"
     },
     {
         "path": "brass-hardware-library-ladders-elegant-details-and-reliable-functionality-for-timeless-libraries.html",
         "type": "file",
-        "md5": "3089c9e936664dcdd957406057ae389c"
+        "md5": "2c0edf2b90bf1a60754c285d37a585b8"
     },
     {
         "path": "contact-us.html",
@@ -112,17 +112,17 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "dbe5378fb2c0525b35516860c2725a5a"
+        "md5": "671c8c27eaf4b7c27e4d8ce2eb4a7de9"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "388acca7a326737e233f3866a405ff18"
+        "md5": "0bc4292c35bfd4b5dedd18f020f4538f"
     },
     {
         "path": "glass-door-wooden-bookcases-elegant-storage-and-timeless-protection-for-home-libraries.html",
         "type": "file",
-        "md5": "0510b7e4d2b10ab615b09fac2daf6fd0"
+        "md5": "515bb362e7de5dd150faab610760d4f0"
     },
     {
         "path": "high-back-wingback-reading-chairs-classic-comfort-and-elegant-seating-for-reading-spaces.html",
@@ -132,7 +132,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "8ce467c1f5496bd68438c7a023e5e800"
+        "md5": "a2b461566bf95223783d6ce7c205ac21"
     },
     {
         "path": "leather-reading-armchairs-timeless-comfort-and-sophisticated-style-for-reading-spaces.html",
@@ -147,7 +147,7 @@
     {
         "path": "loft-sliding-ladders-smart-access-solutions-for-stylish-and-functional-loft-spaces.html",
         "type": "file",
-        "md5": "6b847c9e695bc8b8c6a5c61864cb3561"
+        "md5": "fe1a77b82959b6cab24ac5b4726a7e2d"
     },
     {
         "path": "massive-oak-bookcases-durable-storage-and-timeless-elegance-for-classic-interiors.html",
@@ -643,6 +643,61 @@
         "path": "/media/posts/15/responsive/i-2026-11-18T205358.437-xs.webp",
         "type": "file",
         "md5": "97afbcf85303b639955ea752d9f36098"
+    },
+    {
+        "path": "media/posts/16",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/i-2026-12-01T235119.962.webp",
+        "type": "file",
+        "md5": "264f8fab516d70c5f40fe5b21caa8736"
+    },
+    {
+        "path": "/media/posts/16/i-2026-12-01T235124.615.webp",
+        "type": "file",
+        "md5": "dae97dc6e4fe4460d3df4f8b5f8b9441"
+    },
+    {
+        "path": "media/posts/16/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235119.962-md.webp",
+        "type": "file",
+        "md5": "2ba9443ea0a626643da51585d537328c"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235119.962-sm.webp",
+        "type": "file",
+        "md5": "2ba9443ea0a626643da51585d537328c"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235119.962-xs.webp",
+        "type": "file",
+        "md5": "2ba9443ea0a626643da51585d537328c"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235124.615-lg.webp",
+        "type": "file",
+        "md5": "fbf271824ab913149265dcb1af0a8c70"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235124.615-md.webp",
+        "type": "file",
+        "md5": "fbf271824ab913149265dcb1af0a8c70"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235124.615-sm.webp",
+        "type": "file",
+        "md5": "fbf271824ab913149265dcb1af0a8c70"
+    },
+    {
+        "path": "/media/posts/16/responsive/i-2026-12-01T235124.615-xs.webp",
+        "type": "file",
+        "md5": "fbf271824ab913149265dcb1af0a8c70"
     },
     {
         "path": "media/posts/4",
@@ -1182,7 +1237,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "8c61d1bab0c9889bbe737601915689ef"
+        "md5": "1bef3a28cdb24d436c6c301dab76c9f9"
     },
     {
         "path": "sitemap.xsl",
@@ -1252,7 +1307,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "6ce64485bfe74841731458fbd4ecedf0"
+        "md5": "c1d8dd123df52c0da40f118a1ba58b22"
     },
     {
         "path": "tags/leather-reading-armchairs",
@@ -1282,7 +1337,7 @@
     {
         "path": "/tags/library-rolling-ladders/index.html",
         "type": "file",
-        "md5": "621ed3d7b8c011209d5a009953b90a7b"
+        "md5": "9c8206f09d10a44533bd684883e4d52f"
     },
     {
         "path": "tags/loft-sliding-ladders",
@@ -1362,7 +1417,7 @@
     {
         "path": "/tags/wooden-library-rolling-ladders/index.html",
         "type": "file",
-        "md5": "e9301f63c6324c9395b1683d74fe48b5"
+        "md5": "cfc172913781ee8baaaf7f7969736f90"
     },
     {
         "path": "tall-library-book-shelves-maximizing-vertical-storage-with-timeless-style-and-practical-design.html",
@@ -1380,8 +1435,13 @@
         "md5": "dfd748cc48d47519cee1260ad7b42525"
     },
     {
+        "path": "wooden-library-rolling-ladders-classic-style-and-practical-access-for-home-libraries.html",
+        "type": "file",
+        "md5": "a19e0f243f96af38f239ef21d0e5e4b2"
+    },
+    {
         "path": "wooden-library-rolling-ladders-combining-timeless-craftsmanship-with-practical-library-access.html",
         "type": "file",
-        "md5": "71ea0f024bcbc2ecc816dae3e507c5cc"
+        "md5": "6de37bc4d22cdae871317ba427e64310"
     }
 ]
