@@ -132,7 +132,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "6f5a2a54c97965233909c07ba9844b73"
+        "md5": "8ce467c1f5496bd68438c7a023e5e800"
     },
     {
         "path": "leather-reading-armchairs-timeless-comfort-and-sophisticated-style-for-reading-spaces.html",
@@ -185,6 +185,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/10/responsive/i-2026-11-18T203649.842-2xl.webp",
+        "type": "file",
+        "md5": "80ce9f97cf492fdff7d1c2e0bead94b5"
+    },
+    {
+        "path": "/media/posts/10/responsive/i-2026-11-18T203649.842-lg.webp",
+        "type": "file",
+        "md5": "80ce9f97cf492fdff7d1c2e0bead94b5"
+    },
+    {
         "path": "/media/posts/10/responsive/i-2026-11-18T203649.842-md.webp",
         "type": "file",
         "md5": "80ce9f97cf492fdff7d1c2e0bead94b5"
@@ -195,9 +205,19 @@
         "md5": "80ce9f97cf492fdff7d1c2e0bead94b5"
     },
     {
+        "path": "/media/posts/10/responsive/i-2026-11-18T203649.842-xl.webp",
+        "type": "file",
+        "md5": "80ce9f97cf492fdff7d1c2e0bead94b5"
+    },
+    {
         "path": "/media/posts/10/responsive/i-2026-11-18T203649.842-xs.webp",
         "type": "file",
         "md5": "80ce9f97cf492fdff7d1c2e0bead94b5"
+    },
+    {
+        "path": "/media/posts/10/responsive/i-2026-11-18T203657.084-2xl.webp",
+        "type": "file",
+        "md5": "f476a33bb49bdd7422c0011063e453ff"
     },
     {
         "path": "/media/posts/10/responsive/i-2026-11-18T203657.084-lg.webp",
@@ -211,6 +231,11 @@
     },
     {
         "path": "/media/posts/10/responsive/i-2026-11-18T203657.084-sm.webp",
+        "type": "file",
+        "md5": "f476a33bb49bdd7422c0011063e453ff"
+    },
+    {
+        "path": "/media/posts/10/responsive/i-2026-11-18T203657.084-xl.webp",
         "type": "file",
         "md5": "f476a33bb49bdd7422c0011063e453ff"
     },
@@ -240,6 +265,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/11/responsive/i-2026-11-18T204023.470-2xl.webp",
+        "type": "file",
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
+        "path": "/media/posts/11/responsive/i-2026-11-18T204023.470-lg.webp",
+        "type": "file",
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
         "path": "/media/posts/11/responsive/i-2026-11-18T204023.470-md.webp",
         "type": "file",
         "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
@@ -250,9 +285,19 @@
         "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
     },
     {
+        "path": "/media/posts/11/responsive/i-2026-11-18T204023.470-xl.webp",
+        "type": "file",
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
         "path": "/media/posts/11/responsive/i-2026-11-18T204023.470-xs.webp",
         "type": "file",
-        "md5": "670f2f6bc20867013199518350865d6f"
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
+        "path": "/media/posts/11/responsive/i-2026-11-18T204041.084-2xl.webp",
+        "type": "file",
+        "md5": "c2c12b9fa9909acc18e642275a94a50a"
     },
     {
         "path": "/media/posts/11/responsive/i-2026-11-18T204041.084-lg.webp",
@@ -270,9 +315,14 @@
         "md5": "c2c12b9fa9909acc18e642275a94a50a"
     },
     {
+        "path": "/media/posts/11/responsive/i-2026-11-18T204041.084-xl.webp",
+        "type": "file",
+        "md5": "c2c12b9fa9909acc18e642275a94a50a"
+    },
+    {
         "path": "/media/posts/11/responsive/i-2026-11-18T204041.084-xs.webp",
         "type": "file",
-        "md5": "08dc2575d0c7403756f1fdc17ae00604"
+        "md5": "c2c12b9fa9909acc18e642275a94a50a"
     },
     {
         "path": "media/posts/12",
@@ -295,6 +345,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/12/responsive/i-2026-11-18T204434.996-2xl.webp",
+        "type": "file",
+        "md5": "975f33b4c3d79df87d9addd74c871341"
+    },
+    {
+        "path": "/media/posts/12/responsive/i-2026-11-18T204434.996-lg.webp",
+        "type": "file",
+        "md5": "975f33b4c3d79df87d9addd74c871341"
+    },
+    {
         "path": "/media/posts/12/responsive/i-2026-11-18T204434.996-md.webp",
         "type": "file",
         "md5": "975f33b4c3d79df87d9addd74c871341"
@@ -305,9 +365,19 @@
         "md5": "975f33b4c3d79df87d9addd74c871341"
     },
     {
+        "path": "/media/posts/12/responsive/i-2026-11-18T204434.996-xl.webp",
+        "type": "file",
+        "md5": "975f33b4c3d79df87d9addd74c871341"
+    },
+    {
         "path": "/media/posts/12/responsive/i-2026-11-18T204434.996-xs.webp",
         "type": "file",
-        "md5": "e1e8f13cb5c567eb610e9fbf7770ae94"
+        "md5": "975f33b4c3d79df87d9addd74c871341"
+    },
+    {
+        "path": "/media/posts/12/responsive/i-2026-11-18T204439.976-2xl.webp",
+        "type": "file",
+        "md5": "a515f3e5fe265761b856c0870c16610e"
     },
     {
         "path": "/media/posts/12/responsive/i-2026-11-18T204439.976-lg.webp",
@@ -325,9 +395,14 @@
         "md5": "a515f3e5fe265761b856c0870c16610e"
     },
     {
+        "path": "/media/posts/12/responsive/i-2026-11-18T204439.976-xl.webp",
+        "type": "file",
+        "md5": "a515f3e5fe265761b856c0870c16610e"
+    },
+    {
         "path": "/media/posts/12/responsive/i-2026-11-18T204439.976-xs.webp",
         "type": "file",
-        "md5": "814862c3e0fb33dbff9f420703eef975"
+        "md5": "a515f3e5fe265761b856c0870c16610e"
     },
     {
         "path": "media/posts/13",
@@ -350,6 +425,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/13/responsive/i-2026-11-18T204734.193-2xl.webp",
+        "type": "file",
+        "md5": "b601761c193b62fc0f883b04c91e918b"
+    },
+    {
+        "path": "/media/posts/13/responsive/i-2026-11-18T204734.193-lg.webp",
+        "type": "file",
+        "md5": "b601761c193b62fc0f883b04c91e918b"
+    },
+    {
         "path": "/media/posts/13/responsive/i-2026-11-18T204734.193-md.webp",
         "type": "file",
         "md5": "b601761c193b62fc0f883b04c91e918b"
@@ -360,9 +445,19 @@
         "md5": "b601761c193b62fc0f883b04c91e918b"
     },
     {
+        "path": "/media/posts/13/responsive/i-2026-11-18T204734.193-xl.webp",
+        "type": "file",
+        "md5": "b601761c193b62fc0f883b04c91e918b"
+    },
+    {
         "path": "/media/posts/13/responsive/i-2026-11-18T204734.193-xs.webp",
         "type": "file",
         "md5": "b601761c193b62fc0f883b04c91e918b"
+    },
+    {
+        "path": "/media/posts/13/responsive/i-2026-11-18T204742.036-2xl.webp",
+        "type": "file",
+        "md5": "753fde365bce172c6f5a937a43a359ea"
     },
     {
         "path": "/media/posts/13/responsive/i-2026-11-18T204742.036-lg.webp",
@@ -380,9 +475,14 @@
         "md5": "753fde365bce172c6f5a937a43a359ea"
     },
     {
+        "path": "/media/posts/13/responsive/i-2026-11-18T204742.036-xl.webp",
+        "type": "file",
+        "md5": "753fde365bce172c6f5a937a43a359ea"
+    },
+    {
         "path": "/media/posts/13/responsive/i-2026-11-18T204742.036-xs.webp",
         "type": "file",
-        "md5": "a9abae33d9effca7be350a2b7ffb4db3"
+        "md5": "753fde365bce172c6f5a937a43a359ea"
     },
     {
         "path": "media/posts/14",
@@ -405,6 +505,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/14/responsive/i-2026-11-18T205042.199-2xl.webp",
+        "type": "file",
+        "md5": "71954512f0a91dd937016fc37aa14d92"
+    },
+    {
+        "path": "/media/posts/14/responsive/i-2026-11-18T205042.199-lg.webp",
+        "type": "file",
+        "md5": "71954512f0a91dd937016fc37aa14d92"
+    },
+    {
         "path": "/media/posts/14/responsive/i-2026-11-18T205042.199-md.webp",
         "type": "file",
         "md5": "71954512f0a91dd937016fc37aa14d92"
@@ -415,9 +525,19 @@
         "md5": "71954512f0a91dd937016fc37aa14d92"
     },
     {
+        "path": "/media/posts/14/responsive/i-2026-11-18T205042.199-xl.webp",
+        "type": "file",
+        "md5": "71954512f0a91dd937016fc37aa14d92"
+    },
+    {
         "path": "/media/posts/14/responsive/i-2026-11-18T205042.199-xs.webp",
         "type": "file",
         "md5": "71954512f0a91dd937016fc37aa14d92"
+    },
+    {
+        "path": "/media/posts/14/responsive/i-2026-11-18T205047.540-2xl.webp",
+        "type": "file",
+        "md5": "775b4c0a2671ff57a699106558f4ef77"
     },
     {
         "path": "/media/posts/14/responsive/i-2026-11-18T205047.540-lg.webp",
@@ -431,6 +551,11 @@
     },
     {
         "path": "/media/posts/14/responsive/i-2026-11-18T205047.540-sm.webp",
+        "type": "file",
+        "md5": "775b4c0a2671ff57a699106558f4ef77"
+    },
+    {
+        "path": "/media/posts/14/responsive/i-2026-11-18T205047.540-xl.webp",
         "type": "file",
         "md5": "775b4c0a2671ff57a699106558f4ef77"
     },
@@ -460,6 +585,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/15/responsive/i-2026-11-18T205352.726-2xl.webp",
+        "type": "file",
+        "md5": "74735ef7b8c88de73b0084b4e1a54bff"
+    },
+    {
+        "path": "/media/posts/15/responsive/i-2026-11-18T205352.726-lg.webp",
+        "type": "file",
+        "md5": "74735ef7b8c88de73b0084b4e1a54bff"
+    },
+    {
         "path": "/media/posts/15/responsive/i-2026-11-18T205352.726-md.webp",
         "type": "file",
         "md5": "74735ef7b8c88de73b0084b4e1a54bff"
@@ -470,9 +605,19 @@
         "md5": "74735ef7b8c88de73b0084b4e1a54bff"
     },
     {
+        "path": "/media/posts/15/responsive/i-2026-11-18T205352.726-xl.webp",
+        "type": "file",
+        "md5": "74735ef7b8c88de73b0084b4e1a54bff"
+    },
+    {
         "path": "/media/posts/15/responsive/i-2026-11-18T205352.726-xs.webp",
         "type": "file",
-        "md5": "dcb346d38a4366ce01c535eaaaf608fd"
+        "md5": "74735ef7b8c88de73b0084b4e1a54bff"
+    },
+    {
+        "path": "/media/posts/15/responsive/i-2026-11-18T205358.437-2xl.webp",
+        "type": "file",
+        "md5": "97afbcf85303b639955ea752d9f36098"
     },
     {
         "path": "/media/posts/15/responsive/i-2026-11-18T205358.437-lg.webp",
@@ -490,9 +635,14 @@
         "md5": "97afbcf85303b639955ea752d9f36098"
     },
     {
+        "path": "/media/posts/15/responsive/i-2026-11-18T205358.437-xl.webp",
+        "type": "file",
+        "md5": "97afbcf85303b639955ea752d9f36098"
+    },
+    {
         "path": "/media/posts/15/responsive/i-2026-11-18T205358.437-xs.webp",
         "type": "file",
-        "md5": "36f81768a4c455664c32900e2c6c0692"
+        "md5": "97afbcf85303b639955ea752d9f36098"
     },
     {
         "path": "media/posts/4",
@@ -515,6 +665,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/4/responsive/1ab86bc3ed319c384f1eb8b48d3e9ff5-2xl.jpg",
+        "type": "file",
+        "md5": "c9b1688f4442c2f1920cc5ccf6435b7b"
+    },
+    {
+        "path": "/media/posts/4/responsive/1ab86bc3ed319c384f1eb8b48d3e9ff5-lg.jpg",
+        "type": "file",
+        "md5": "c9b1688f4442c2f1920cc5ccf6435b7b"
+    },
+    {
         "path": "/media/posts/4/responsive/1ab86bc3ed319c384f1eb8b48d3e9ff5-md.jpg",
         "type": "file",
         "md5": "c9b1688f4442c2f1920cc5ccf6435b7b"
@@ -522,12 +682,22 @@
     {
         "path": "/media/posts/4/responsive/1ab86bc3ed319c384f1eb8b48d3e9ff5-sm.jpg",
         "type": "file",
-        "md5": "bf107448b8b482b292ae2f644aefab4c"
+        "md5": "c9b1688f4442c2f1920cc5ccf6435b7b"
+    },
+    {
+        "path": "/media/posts/4/responsive/1ab86bc3ed319c384f1eb8b48d3e9ff5-xl.jpg",
+        "type": "file",
+        "md5": "c9b1688f4442c2f1920cc5ccf6435b7b"
     },
     {
         "path": "/media/posts/4/responsive/1ab86bc3ed319c384f1eb8b48d3e9ff5-xs.jpg",
         "type": "file",
-        "md5": "05439bd1469942a2ddd7d2ec51c635c8"
+        "md5": "a267a636c8831fde28c8d655051cedac"
+    },
+    {
+        "path": "/media/posts/4/responsive/efe2e90ce23e1656cd1279bf662e60a9-2xl.jpg",
+        "type": "file",
+        "md5": "0729af42f74f582be69731b4141ec418"
     },
     {
         "path": "/media/posts/4/responsive/efe2e90ce23e1656cd1279bf662e60a9-lg.jpg",
@@ -537,17 +707,22 @@
     {
         "path": "/media/posts/4/responsive/efe2e90ce23e1656cd1279bf662e60a9-md.jpg",
         "type": "file",
-        "md5": "88b541595e0823f17ed88054b168df21"
+        "md5": "2e2c1d475003b737470805456c2f9e75"
     },
     {
         "path": "/media/posts/4/responsive/efe2e90ce23e1656cd1279bf662e60a9-sm.jpg",
         "type": "file",
-        "md5": "16c60894b9ebdc72c6435c501859680c"
+        "md5": "88b541595e0823f17ed88054b168df21"
+    },
+    {
+        "path": "/media/posts/4/responsive/efe2e90ce23e1656cd1279bf662e60a9-xl.jpg",
+        "type": "file",
+        "md5": "0729af42f74f582be69731b4141ec418"
     },
     {
         "path": "/media/posts/4/responsive/efe2e90ce23e1656cd1279bf662e60a9-xs.jpg",
         "type": "file",
-        "md5": "8b405b9063a621850082fe017789a545"
+        "md5": "523c76e9ff27a8a50582d90ea11ece39"
     },
     {
         "path": "media/posts/5",
@@ -570,6 +745,11 @@
         "md5": false
     },
     {
+        "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-2-2xl.jpg",
+        "type": "file",
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
+    },
+    {
         "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-2-lg.jpg",
         "type": "file",
         "md5": "0e5eaa652366938d525d05f952eb93a6"
@@ -582,12 +762,27 @@
     {
         "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-2-sm.jpg",
         "type": "file",
-        "md5": "7d625012124e67d1cd1270117e07b2b4"
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
+    },
+    {
+        "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-2-xl.jpg",
+        "type": "file",
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
     },
     {
         "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-2-xs.jpg",
         "type": "file",
-        "md5": "d8a275d770636c91779aeaafbc7c67fd"
+        "md5": "db4f81abec30079582b3b8d8372ddd9e"
+    },
+    {
+        "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-3-2xl.jpg",
+        "type": "file",
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
+    },
+    {
+        "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-3-lg.jpg",
+        "type": "file",
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
     },
     {
         "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-3-md.jpg",
@@ -597,12 +792,17 @@
     {
         "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-3-sm.jpg",
         "type": "file",
-        "md5": "7d625012124e67d1cd1270117e07b2b4"
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
+    },
+    {
+        "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-3-xl.jpg",
+        "type": "file",
+        "md5": "0e5eaa652366938d525d05f952eb93a6"
     },
     {
         "path": "/media/posts/5/responsive/f7c08406f88e2319a3485e6b5dfcdbc3-3-xs.jpg",
         "type": "file",
-        "md5": "d8a275d770636c91779aeaafbc7c67fd"
+        "md5": "db4f81abec30079582b3b8d8372ddd9e"
     },
     {
         "path": "media/posts/6",
@@ -625,6 +825,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/6/responsive/i-100-2xl.webp",
+        "type": "file",
+        "md5": "3c945b837d539876261ca6e2173c1e89"
+    },
+    {
+        "path": "/media/posts/6/responsive/i-100-lg.webp",
+        "type": "file",
+        "md5": "3c945b837d539876261ca6e2173c1e89"
+    },
+    {
         "path": "/media/posts/6/responsive/i-100-md.webp",
         "type": "file",
         "md5": "3c945b837d539876261ca6e2173c1e89"
@@ -635,9 +845,19 @@
         "md5": "3c945b837d539876261ca6e2173c1e89"
     },
     {
+        "path": "/media/posts/6/responsive/i-100-xl.webp",
+        "type": "file",
+        "md5": "3c945b837d539876261ca6e2173c1e89"
+    },
+    {
         "path": "/media/posts/6/responsive/i-100-xs.webp",
         "type": "file",
         "md5": "3c945b837d539876261ca6e2173c1e89"
+    },
+    {
+        "path": "/media/posts/6/responsive/i-99-2xl.webp",
+        "type": "file",
+        "md5": "f816eb448d9ba859f01a1ff306a1b043"
     },
     {
         "path": "/media/posts/6/responsive/i-99-lg.webp",
@@ -651,6 +871,11 @@
     },
     {
         "path": "/media/posts/6/responsive/i-99-sm.webp",
+        "type": "file",
+        "md5": "f816eb448d9ba859f01a1ff306a1b043"
+    },
+    {
+        "path": "/media/posts/6/responsive/i-99-xl.webp",
         "type": "file",
         "md5": "f816eb448d9ba859f01a1ff306a1b043"
     },
@@ -680,6 +905,11 @@
         "md5": false
     },
     {
+        "path": "/media/posts/7/responsive/i-2026-11-18T201653.793-2xl.webp",
+        "type": "file",
+        "md5": "87c9cb71a8d3b3180287e31745789369"
+    },
+    {
         "path": "/media/posts/7/responsive/i-2026-11-18T201653.793-lg.webp",
         "type": "file",
         "md5": "87c9cb71a8d3b3180287e31745789369"
@@ -695,9 +925,24 @@
         "md5": "87c9cb71a8d3b3180287e31745789369"
     },
     {
+        "path": "/media/posts/7/responsive/i-2026-11-18T201653.793-xl.webp",
+        "type": "file",
+        "md5": "87c9cb71a8d3b3180287e31745789369"
+    },
+    {
         "path": "/media/posts/7/responsive/i-2026-11-18T201653.793-xs.webp",
         "type": "file",
-        "md5": "c44209b3128f34f3363c63a5fdd2a0f4"
+        "md5": "87c9cb71a8d3b3180287e31745789369"
+    },
+    {
+        "path": "/media/posts/7/responsive/i-2026-11-18T201934.202-2xl.webp",
+        "type": "file",
+        "md5": "c186ef67e7e1825379275de9c1fe4371"
+    },
+    {
+        "path": "/media/posts/7/responsive/i-2026-11-18T201934.202-lg.webp",
+        "type": "file",
+        "md5": "c186ef67e7e1825379275de9c1fe4371"
     },
     {
         "path": "/media/posts/7/responsive/i-2026-11-18T201934.202-md.webp",
@@ -710,9 +955,14 @@
         "md5": "c186ef67e7e1825379275de9c1fe4371"
     },
     {
+        "path": "/media/posts/7/responsive/i-2026-11-18T201934.202-xl.webp",
+        "type": "file",
+        "md5": "c186ef67e7e1825379275de9c1fe4371"
+    },
+    {
         "path": "/media/posts/7/responsive/i-2026-11-18T201934.202-xs.webp",
         "type": "file",
-        "md5": "26cffd859a4401ecd795ef60eb586d8f"
+        "md5": "c186ef67e7e1825379275de9c1fe4371"
     },
     {
         "path": "media/posts/8",
@@ -735,6 +985,16 @@
         "md5": false
     },
     {
+        "path": "/media/posts/8/responsive/i-2026-11-18T202715.898-2xl.webp",
+        "type": "file",
+        "md5": "bd9a56ee37464244427f616af9792a0b"
+    },
+    {
+        "path": "/media/posts/8/responsive/i-2026-11-18T202715.898-lg.webp",
+        "type": "file",
+        "md5": "bd9a56ee37464244427f616af9792a0b"
+    },
+    {
         "path": "/media/posts/8/responsive/i-2026-11-18T202715.898-md.webp",
         "type": "file",
         "md5": "bd9a56ee37464244427f616af9792a0b"
@@ -745,9 +1005,19 @@
         "md5": "bd9a56ee37464244427f616af9792a0b"
     },
     {
+        "path": "/media/posts/8/responsive/i-2026-11-18T202715.898-xl.webp",
+        "type": "file",
+        "md5": "bd9a56ee37464244427f616af9792a0b"
+    },
+    {
         "path": "/media/posts/8/responsive/i-2026-11-18T202715.898-xs.webp",
         "type": "file",
-        "md5": "4da7c3f26e1dc556ccab207c99d82951"
+        "md5": "bd9a56ee37464244427f616af9792a0b"
+    },
+    {
+        "path": "/media/posts/8/responsive/i-2026-11-18T202720.345-2xl.webp",
+        "type": "file",
+        "md5": "0c608bd0024b80d12a8146da6f00429f"
     },
     {
         "path": "/media/posts/8/responsive/i-2026-11-18T202720.345-lg.webp",
@@ -765,9 +1035,14 @@
         "md5": "0c608bd0024b80d12a8146da6f00429f"
     },
     {
+        "path": "/media/posts/8/responsive/i-2026-11-18T202720.345-xl.webp",
+        "type": "file",
+        "md5": "0c608bd0024b80d12a8146da6f00429f"
+    },
+    {
         "path": "/media/posts/8/responsive/i-2026-11-18T202720.345-xs.webp",
         "type": "file",
-        "md5": "db3ce71fcc76c68817a467e0a5610b8d"
+        "md5": "0c608bd0024b80d12a8146da6f00429f"
     },
     {
         "path": "media/posts/9",
@@ -790,6 +1065,11 @@
         "md5": false
     },
     {
+        "path": "/media/posts/9/responsive/i-2026-11-18T203226.460-2xl.webp",
+        "type": "file",
+        "md5": "0935a35ac0bb97781d42762d875b2800"
+    },
+    {
         "path": "/media/posts/9/responsive/i-2026-11-18T203226.460-lg.webp",
         "type": "file",
         "md5": "0935a35ac0bb97781d42762d875b2800"
@@ -805,9 +1085,24 @@
         "md5": "0935a35ac0bb97781d42762d875b2800"
     },
     {
+        "path": "/media/posts/9/responsive/i-2026-11-18T203226.460-xl.webp",
+        "type": "file",
+        "md5": "0935a35ac0bb97781d42762d875b2800"
+    },
+    {
         "path": "/media/posts/9/responsive/i-2026-11-18T203226.460-xs.webp",
         "type": "file",
         "md5": "0935a35ac0bb97781d42762d875b2800"
+    },
+    {
+        "path": "/media/posts/9/responsive/i-2026-11-18T203230.940-2xl.webp",
+        "type": "file",
+        "md5": "984d2e22cc62e4bc4b2f94aa22f809ba"
+    },
+    {
+        "path": "/media/posts/9/responsive/i-2026-11-18T203230.940-lg.webp",
+        "type": "file",
+        "md5": "984d2e22cc62e4bc4b2f94aa22f809ba"
     },
     {
         "path": "/media/posts/9/responsive/i-2026-11-18T203230.940-md.webp",
@@ -816,6 +1111,11 @@
     },
     {
         "path": "/media/posts/9/responsive/i-2026-11-18T203230.940-sm.webp",
+        "type": "file",
+        "md5": "984d2e22cc62e4bc4b2f94aa22f809ba"
+    },
+    {
+        "path": "/media/posts/9/responsive/i-2026-11-18T203230.940-xl.webp",
         "type": "file",
         "md5": "984d2e22cc62e4bc4b2f94aa22f809ba"
     },
